@@ -76,6 +76,25 @@ The skill picks sensible defaults (limit 10-20 pages, markdown format, JS render
 
 See the [Cloudflare docs](https://developers.cloudflare.com/browser-rendering/rest-api/crawl-endpoint/) for the full parameter reference.
 
+## Pricing
+
+The crawl endpoint uses Cloudflare's [Browser Rendering pricing](https://developers.cloudflare.com/browser-rendering/pricing/). The REST API is charged on browser hours only (no concurrency fee).
+
+| Plan | Included | Overage |
+|------|----------|---------|
+| Workers Free | 10 min/day | N/A |
+| Workers Paid ($5/mo) | 10 hrs/month | $0.09/hr |
+
+### Crawl-specific limits
+
+| | Workers Free | Workers Paid |
+|--|--------------|--------------|
+| Crawl jobs per day | 5 | No fixed limit |
+| Max pages per crawl | 100 | No fixed limit |
+| API requests per minute | 6 | 600 |
+
+For most use cases this is very cheap. A 50-hour month on the paid plan costs $3.60 in overage. Setting `render: false` for static sites reduces browser time significantly.
+
 ## Requirements
 
 - A Cloudflare account with Browser Rendering access
