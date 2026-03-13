@@ -1,0 +1,8 @@
+{
+  "name": "crawl",
+  "version": "0.1.0",
+  "description": "Crawl websites using Cloudflare's Browser Rendering crawl API. Returns page content as Markdown, HTML, or structured JSON with JavaScript rendering, sitemap discovery, and pagination.",
+  "author": {
+    "name": "Kurtis Baron"
+  }
+}
